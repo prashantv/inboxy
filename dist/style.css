@@ -30,7 +30,8 @@ html.inboxy .flex-table-body {
 /* Make unread messages grey for light theme, when Simplify is not used */
 html.inboxy:not(.simplify):not(.simpl) tr:not(.bundle-row).zE:not(.x7),
 html.inboxy:not(.simplify):not(.simpl) .bundle-row.zE:not(.visible):not(.x7) {
-    background-color: rgba(0, 0, 0, 0.09);
+    /* Tweak to ensure unread is still emphasized */
+    background-color: rgba(0, 0, 0, 0.01);
 }
 
 /* Make unread messages light blue for default theme, when Simplify is not used */
