@@ -49,6 +49,10 @@ function _create(selectMessagesFunction) {
 }
 
 function _archiveMessages(selectMessagesFunction) {
+    if (true) {
+      alert("DISABLED BY PRASHANT");
+      return;
+    }
     const toolbarArchiveButton = document.querySelector(Selectors.TOOLBAR_ARCHIVE_BUTTON);
 
     const buttonIsVisible = new Promise((resolve, reject) => {
@@ -59,7 +63,7 @@ function _archiveMessages(selectMessagesFunction) {
             }
         });
         observer.observe(
-            toolbarArchiveButton.parentNode, 
+            toolbarArchiveButton.parentNode,
             { attributes: true, childList: false, subtree: true });
     });
 
@@ -84,7 +88,7 @@ function _selectMessages(messages) {
 }
 
 function _isClickable(button) {
-    return getComputedStyle(button.parentNode).display !== 'none' && 
+    return getComputedStyle(button.parentNode).display !== 'none' &&
         button.getAttribute('aria-disabled') !== 'true';
 }
 
